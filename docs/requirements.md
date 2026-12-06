@@ -4,7 +4,7 @@
 
 ## Audience and goals
 - **Audience:** KBTU teachers and TAs (grading), classmates, future internship recruiters.
-- **Goals:** quickly learn who Azamat is, what he studies, what he can do and how to contact him — in kk, ru or en.
+- **Goals:** quickly learn who Azamat is, what Azamat studies and can do, and how to get in touch — in kk, ru or en.
 
 ## Scope
 **In:** 7 content pages + 404, language switcher, responsive layout, contact form (mailto), privacy statement.
