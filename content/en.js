@@ -147,31 +147,31 @@ window.SITE_CONTENT.en = {
         },
         {
           name: "Family Budget Tracker",
-          text: "Team project: a shared family budget. Family members record income and expenses and see the common balance right away; the admin sets monthly limits per category and reads the audit log. The interface is in three languages.",
+          text: "Team project: a shared family budget. Family members record income and expenses and see the common balance right away; the admin sets monthly limits per category and reads the audit log. The interface is in three languages. My role: developer.",
           tech: "Python · Streamlit · PostgreSQL / SQLite",
           link: "https://github.com/NoName376/basics-IS-project"
         },
         {
           name: "Fairly — a proctoring app",
-          text: "TODO: what it does and what your role was",
+          text: "TODO: what the app does (my role: developer)",
           tech: "TODO: technologies",
           link: ""
         },
         {
           name: "Uni Portal",
-          text: "A university portal with student, teacher and admin roles: courses, JWT sign-in and a REST API.",
+          text: "A university portal with student, teacher and admin roles: courses, JWT sign-in and a REST API. My role: developer.",
           tech: "Django REST Framework · Angular",
           link: "https://github.com/1he0den/uni-portal"
         },
         {
           name: "Smart Campus",
-          text: "Checks which campus rooms are free: capacity and equipment filters, booking rules and automated tests.",
+          text: "Checks which campus rooms are free: capacity and equipment filters, booking rules and automated tests. My role: developer.",
           tech: "React · TypeScript · Vite · Tailwind CSS · Vitest",
           link: "https://github.com/MneLEEEn/smart-campus-checker"
         },
         {
           name: "Midnight Rampage",
-          text: "A team game made with Unity.",
+          text: "A team game made with Unity. My role: developer.",
           tech: "Unity · C#",
           link: "https://github.com/nurbolik/Project-Midnight-Rampage-"
         }

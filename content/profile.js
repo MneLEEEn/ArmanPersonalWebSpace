@@ -9,8 +9,7 @@ window.SITE_PROFILE = {
   email: "a_akhmetshiev@kbtu.kz",
   links: [
     { id: "email", label: "a_akhmetshiev@kbtu.kz", url: "mailto:a_akhmetshiev@kbtu.kz" },
-    { id: "github", label: "GitHub", url: null },
-    { id: "telegram", label: "Telegram", url: null },
-    { id: "linkedin", label: "LinkedIn", url: null }
+    { id: "github", label: "GitHub: MneLEEEn", url: "https://github.com/MneLEEEn" },
+    { id: "telegram", label: "Telegram: @akarmt", url: "https://t.me/akarmt" }
   ]
 };
