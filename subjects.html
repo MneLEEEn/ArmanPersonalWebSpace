@@ -56,7 +56,14 @@
       <div class="window-body">
         <h1 data-i18n="pages.subjects.heading"></h1>
         <p class="lead" data-i18n="pages.subjects.intro"></p>
-        <ul class="cards" data-i18n-list="pages.subjects.items"><template><li class="card"><h3 data-field="name"></h3><p data-field="text"></p></li></template></ul>
+        <section aria-labelledby="completed-title">
+          <h2 id="completed-title" data-i18n="pages.subjects.completedTitle"></h2>
+          <ul class="cards" data-i18n-list="pages.subjects.items"><template><li class="card"><h3 data-field="name"></h3><p data-field="text"></p></li></template></ul>
+        </section>
+        <section aria-labelledby="current-title">
+          <h2 id="current-title" data-i18n="pages.subjects.currentTitle"></h2>
+          <ul class="plain-list" data-i18n-list="pages.subjects.current"><template><li data-field="."></li></template></ul>
+        </section>
       </div>
     </main>
 

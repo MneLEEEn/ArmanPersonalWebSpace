@@ -83,13 +83,30 @@ window.SITE_CONTENT.en = {
     subjects: {
       title: "Subjects",
       description: "Subjects Arman has completed at KBTU, with short descriptions.",
-      heading: "Completed subjects",
-      intro: "Courses I've completed at KBTU and what they taught me. I don't publish grades.",
+      heading: "Subjects",
+      intro: "Courses I've completed at KBTU and what they cover. I don't publish grades.",
+      completedTitle: "Completed",
       items: [
-        { name: "TODO: subject name 1", text: "TODO: what you learned in this course" },
-        { name: "TODO: subject name 2", text: "TODO: what you learned in this course" },
-        { name: "TODO: subject name 3", text: "TODO: what you learned in this course" },
-        { name: "TODO: subject name 4", text: "TODO: what you learned in this course" }
+        { name: "Principles of Programming I and II", text: "Programming basics: from variables, loops and functions to working with data and structuring programs." },
+        { name: "Discrete Structures", text: "Logic, sets, combinatorics and graphs: the maths behind computer science." },
+        { name: "Maths: Calculus 1–2, Linear Algebra, Statistics", text: "Limits, derivatives and integrals, matrices and vectors, probability and data analysis." },
+        { name: "Algorithms and Data Structures", text: "Sorting, searching, lists, trees, graphs and algorithm complexity." },
+        { name: "Databases", text: "Relational database design and SQL queries." },
+        { name: "Computer Systems Architecture", text: "How a computer works: processor, memory, data representation." },
+        { name: "Object-Oriented Programming and Design", text: "Classes, inheritance, polymorphism and code design principles." },
+        { name: "Web Development", text: "Building websites and web applications." },
+        { name: "IT Infrastructure and Computer Networks", text: "How networks and IT infrastructure work: protocols, addressing, servers." },
+        { name: "Unity Game Engine II", text: "Making games with Unity." },
+        { name: "Languages", text: "English (C1 level) and Kazakh (A1)." }
+      ],
+      currentTitle: "Studying now (fall 2026)",
+      current: [
+        "Introduction to Machine Learning",
+        "Software Development Tools",
+        "Fundamentals of Cybersecurity",
+        "Business Fundamentals for Information Systems",
+        "Fundamentals of Information Systems",
+        "Presentation Skills"
       ]
     },
     life: {
