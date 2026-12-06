@@ -94,6 +94,24 @@
   }
   initBannerFx();
 
+  /* Pause/play button for the banner animation, remembered between pages. */
+  (function () {
+    var banner = document.querySelector(".banner");
+    var btn = document.querySelector(".banner-pause");
+    if (!banner || !btn) return;
+    var KEY = "arman-zone-paused";
+    function set(paused) {
+      banner.classList.toggle("is-paused", paused);
+      btn.setAttribute("aria-pressed", String(paused));
+      btn.textContent = paused ? "▶" : "❚❚";
+      try { localStorage.setItem(KEY, paused ? "1" : "0"); } catch (e) { /* ignore */ }
+    }
+    var saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (e) { /* ignore */ }
+    set(saved === "1");
+    btn.addEventListener("click", function () { set(!banner.classList.contains("is-paused")); });
+  })();
+
   /* ---------- contact form ---------- */
 
   var form = document.getElementById("contact-form");

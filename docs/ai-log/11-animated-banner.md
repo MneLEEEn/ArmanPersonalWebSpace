@@ -32,3 +32,14 @@ a traveller with a guitar case, a straw-hat wanderer with a staff and red scarf,
 
 ## Owner's evaluation
 _TODO (Arman)_
+
+## Defect report from the owner (verbatim)
+
+> анимации нет в новой зипке
+
+- Checked the zip: all files (CSS, sprite, JS) were included. Probable causes: (1) Windows "Animation effects" off →
+  `prefers-reduced-motion: reduce` → the global rule `* { animation: none }` froze everything; (2) cached old CSS/JS on the host.
+- Fixes: reduced-motion now stops only fast/flashing motion (ticker, blinkies, twinkle, petals, glow) and slows the
+  clouds and travellers instead of freezing them; added a pause/play button on the banner (WCAG 2.2.2, remembered in
+  localStorage, translated aria-label); added `?v=` cache-busting to every CSS/JS link.
+- Verified with headless Chrome `--force-prefers-reduced-motion`: travellers move between 3 s and 15 s.

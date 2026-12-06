@@ -39,6 +39,7 @@ window.SITE_CONTENT.en = {
       { k: "道", reading: "michi", meaning: "way, path" }
     ],
     githubFooter: "my GitHub",
+    pauseAnim: "Pause or play the animation",
     sideTitle: "webmaster",
     sideText: "Arman, a third-year KBTU student. I build this site myself and improve it bit by bit.",
     avatarAlt: "A red pixel-art electric guitar among sakura petals, the site's avatar",

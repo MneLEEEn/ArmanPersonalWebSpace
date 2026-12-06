@@ -560,11 +560,11 @@ p { margin: 0 0 1em; }
 
 /* 13. Motion & print ------------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation: none !important;
-    transition: none !important;
-    scroll-behavior: auto !important;
-  }
+  /* Fast or flashing motion stops; the slow banner drift stays (see section 14),
+     and the banner has its own pause button. */
+  html { scroll-behavior: auto; }
+  .ticker p, .blinkie, .banner-sun, .banner-star { animation: none !important; }
+  .card, .btn { transition: none !important; }
   .ticker { white-space: normal; }
   .ticker p { padding: .4rem 1rem; }
 }
@@ -579,8 +579,9 @@ p { margin: 0 0 1em; }
 /* 14. Animated banner ------------------------------------------------------
    Original pixel layers on top of banner.png: drifting clouds, sun shimmer,
    three travellers walking toward the torii, twinkling stars and falling
-   sakura petals (stars/petals are added by js/main.js). All of it stops
-   under prefers-reduced-motion (rule in section 13). */
+   sakura petals (stars/petals are added by js/main.js).
+   prefers-reduced-motion: petals/twinkle/glow off, clouds and travellers slower.
+   The pause button (WCAG 2.2.2) freezes everything and is remembered. */
 .banner-fx { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
 
 .banner-clouds {
@@ -643,4 +644,24 @@ p { margin: 0 0 1em; }
 
 @media (prefers-reduced-motion: reduce) {
   .petal { display: none; }
+  .banner-clouds { animation-duration: 180s; }
+  .travellers { animation-duration: 1.2s, 120s; }
 }
+
+.banner.is-paused .banner-fx,
+.banner.is-paused .banner-fx * { animation-play-state: paused !important; }
+
+.banner-pause {
+  position: absolute;
+  right: .6rem;
+  bottom: .6rem;
+  z-index: 2;
+  min-width: 2.2rem;
+  min-height: 2.2rem;
+  font: 700 .85rem/1 var(--font-head);
+  color: #f4e9ef;
+  background: rgba(20, 6, 14, .75);
+  border: 1px solid var(--line-hi);
+  cursor: pointer;
+}
+.banner-pause:hover { background: var(--bar); }
