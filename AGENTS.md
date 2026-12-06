@@ -31,12 +31,14 @@ Hosted on InfinityFree (Apache, static files, PHP available but unused). No buil
 python3 -m http.server 8000     # preview
 node tests/check.mjs            # must pass before every commit
 node tests/check.mjs --todo     # list remaining placeholders
+node tests/e2e.mjs              # 17 headless-Chrome tests; run after layout, JS or content changes
 ```
 
 ## Acceptance criteria (summary)
 - All pages render in kk/ru/en, switching works on every page and persists between pages.
 - No horizontal scroll at 360px width; layout is 3 columns ≥ 981px, 2 columns ≥ 681px, 1 column below.
 - `node tests/check.mjs` passes.
+- `node tests/e2e.mjs` passes (17/17).
 - Contact form shows localized validation errors and never sends data to a server.
 
 ## AI log

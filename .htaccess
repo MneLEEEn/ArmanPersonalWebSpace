@@ -1,3 +1,19 @@
-ErrorDocument 404 /404.html
+# arman.zone — Apache settings for InfinityFree
 AddDefaultCharset UTF-8
 Options -Indexes
+ErrorDocument 404 /404.html
+
+# Always use HTTPS (InfinityFree terminates SSL in front of Apache, so check the forwarded protocol too)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteCond %{HTTPS} off
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# Basic security headers (no CSP on purpose: it could break the host's anti-bot check page)
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>

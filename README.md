@@ -28,6 +28,7 @@ js/main.js      contact links, contact form validation + mailto, "last updated" 
 css/style.css   all styles (Y2K theme, responsive layout, reduced-motion support)
 assets/         original pixel art: avatar.png, favicon.png, banner.png, kanji tile
 tests/check.mjs static checks (translations, links, a11y basics, privacy)
+tests/e2e.mjs   17 browser tests in headless Chrome (no npm packages)
 docs/           requirements, design notes, AI prompt log
 ```
 
@@ -44,6 +45,8 @@ python3 -m http.server 8000      # then open http://localhost:8000
 ```bash
 node tests/check.mjs          # must print "all checks passed"
 node tests/check.mjs --todo   # list placeholders that still need real content
+node tests/e2e.mjs            # browser tests; needs Google Chrome (CHROME=/path to override)
+node tests/e2e.mjs --base=https://armanpersonalwebspace.rf.gd/   # same tests against the live site
 ```
 
 The checks cover: same keys in all three languages, every `data-i18n` key exists, UTF-8 + `lang`

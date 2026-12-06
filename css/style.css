@@ -548,7 +548,7 @@ p { margin: 0 0 1em; }
   .sidebar { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
   .topbar { justify-content: center; }
   .container > * { margin-left: .5rem; margin-right: .5rem; }
-  .banner { min-height: 170px; }
+  .banner { aspect-ratio: auto; height: 170px; } /* a min-height with aspect-ratio would widen it past the screen */
   .banner-link { top: 10%; left: 5%; right: 18%; }
   .banner-sub { font-size: .75rem; }
   .navbar ul { gap: 0 .9rem; }
