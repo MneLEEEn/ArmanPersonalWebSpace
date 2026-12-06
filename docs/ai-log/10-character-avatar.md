@@ -23,3 +23,11 @@ The reference picture is not committed and was not traced.
 
 ## Owner's evaluation
 _TODO (Arman)_
+
+## Follow-up prompt (verbatim)
+
+> пусть не будет таким квадратным, побольше пикселей, пусть капюшон надетый
+
+- Redrawn at 80×128 (was 40×64) with `ImageDraw` ellipses/rounded shapes instead of rectangles, hood up with bangs
+  under it, drawstrings, pocket, folds on the wide pants, 1-px dark outline around character and motorcycle.
+- Cigarette and smoke kept as the owner asked. Favicon re-cropped from the hooded head.
