@@ -46,3 +46,10 @@ _TODO (Arman)_
 - Kept the self-drawn character (hood up, hidden face, no motorcycle) and removed the cigarette and smoke.
 - The owner's reference picture itself is **not** used on the site: its author and license are unknown, and the
   assignment requires every reused image to be sourced and licensed and the site to be original.
+
+## Follow-up prompt 5 (verbatim)
+
+> кароче оставь гитару
+
+- Decision: the character avatar is dropped; the pixel guitar avatar from entry 09 is restored (also as favicon).
+  Lesson: several fast visual iterations converged back to the first option; the character scripts stay in the log only.

@@ -259,7 +259,7 @@ p { margin: 0 0 1em; }
   flex-shrink: 0;
   width: 120px;
   height: auto;
-  aspect-ratio: 60 / 89;
+  aspect-ratio: 1 / 1;
   padding: 0;
   background: #2a0f22;
   border: 1px solid var(--line-hi);
