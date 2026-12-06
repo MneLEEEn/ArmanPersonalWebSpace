@@ -64,8 +64,8 @@ Free InfinityFree hosting and subdomain, no purchases; static files; deadline 20
 | Priority | Item | Iteration |
 |----------|------|-----------|
 | Must | Page skeleton, i18n mechanism, Y2K theme, responsive layout | 1 (done) |
-| Must | Real content in kk/ru/en instead of `TODO:` | 2 |
-| Must | Contact links + public email | 2 |
+| Must | Real content in kk/ru/en instead of `TODO:` | 2 (done) |
+| Must | Contact links + public email | 2 (done) |
 | Must | Deploy to InfinityFree with HTTPS, test the live URL | 2 |
 | Should | Agentic code review + fixes, traceability table, manual test with another person | 2 |
 | Could | Extra language, small animations, project screenshots | 3 |

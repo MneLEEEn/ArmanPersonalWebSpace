@@ -10,5 +10,6 @@ exact prompt, tool and model, date, what was used, problems found, changes made,
 | 03 | 2026-12-06 | Implementation: projects from GitHub READMEs, contact email | [03-projects-contacts.md](03-projects-contacts.md) |
 | 04 | 2026-12-06 | Implementation: subjects from transcript screenshots (grades omitted) | [04-subjects.md](04-subjects.md) |
 | 05 | 2026-12-06 | Implementation: GitHub/Telegram links, project roles | [05-links-roles.md](05-links-roles.md) |
+| 06 | 2026-12-06 | Implementation: schools, achievement, plans, Fairly; 0 placeholders left | [06-final-content.md](06-final-content.md) |
 
 Template for new entries: copy `01-initial-build.md`, keep the same headings.

@@ -71,14 +71,11 @@ window.SITE_CONTENT.en = {
         { label: "School", value: "School of Information Technologies and Engineering (SITE)" },
         { label: "Year", value: "3rd year" }
       ],
-      kbtuText: "TODO: why you chose KBTU and this major",
       schoolTitle: "Before university",
       schoolRows: [
-        { label: "School", value: "TODO: school name" },
-        { label: "City", value: "TODO: city" },
-        { label: "Years", value: "TODO: years of study" }
-      ],
-      schoolText: "TODO: what you remember from school, class profile, olympiads"
+        { label: "Grades 1–6", value: "Secondary School No. 24 (MBOU SOSh No. 24)" },
+        { label: "Grades 7–11", value: "Astrakhan Technical Lyceum (ATL)" }
+      ]
     },
     subjects: {
       title: "Subjects",
@@ -123,13 +120,9 @@ window.SITE_CONTENT.en = {
         { name: "Military topics", text: "I'm into anything military-related." },
         { name: "Code and Linux", text: "I love programming and ricing Linux: tuning how my desktop looks and works." }
       ],
-      achievementsTitle: "Achievements",
+      achievementsTitle: "Achievements and sport",
       achievements: [
-        { name: "TODO: achievement", text: "TODO: where, when and what exactly" }
-      ],
-      activitiesTitle: "Extracurricular activities",
-      activities: [
-        { name: "TODO: club, volunteering or event", text: "TODO: your role" }
+        { name: "Judo", text: "Orange belt." }
       ]
     },
     projects: {
@@ -153,8 +146,8 @@ window.SITE_CONTENT.en = {
         },
         {
           name: "Fairly — a proctoring app",
-          text: "TODO: what the app does (my role: developer)",
-          tech: "TODO: technologies",
+          text: "At the planning stage, built by a team of two. The idea: quizzes on the student's phone with built-in anti-cheat — the app detects leaving the quiz, screenshots and screen recording, shuffles questions, and the teacher can stop a quiz live. A pitch for investors is ready.",
+          tech: "mobile app · project plan",
           link: ""
         },
         {
@@ -182,13 +175,13 @@ window.SITE_CONTENT.en = {
       description: "Arman's study and career plans.",
       heading: "Future plans",
       intro: "Where I want to get to and what I'm doing about it.",
-      shortTitle: "Next year",
+      shortTitle: "This semester",
       short: [
-        { name: "TODO: goal for the next year", text: "TODO: how you plan to reach it" }
+        { name: "Finish the fall semester with top marks", text: "Machine learning, cybersecurity, information systems and the other fall 2026 courses." }
       ],
-      longTitle: "After university",
+      longTitle: "Next",
       long: [
-        { name: "TODO: career goal", text: "TODO: why this one" }
+        { name: "Work and Travel in the USA", text: "I want to go to the USA on the Work and Travel programme." }
       ]
     },
     contact: {

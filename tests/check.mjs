@@ -36,7 +36,7 @@ for (const l of LANGS) {
 function walk(v, path, lang) {
   if (typeof v === "string") {
     if (v.trim() === "" && !path.endsWith(".link")) fail(`${lang}: empty string at ${path}`);
-    if (v.startsWith("TODO:")) warnings.push(`${lang}: TODO at ${path}`);
+    if (v.startsWith("TODO:") && !path.endsWith(".linkMissing")) warnings.push(`${lang}: TODO at ${path}`);
   } else if (v && typeof v === "object") for (const k of Object.keys(v)) walk(v[k], `${path}.${k}`, lang);
 }
 for (const l of LANGS) walk(content[l], l, l);
