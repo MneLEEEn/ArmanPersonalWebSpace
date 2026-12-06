@@ -6,5 +6,6 @@ exact prompt, tool and model, date, what was used, problems found, changes made,
 | # | Date | Stage | File |
 |---|------|-------|------|
 | 01 | 2026-12-06 | Planning + implementation: first usable version | [01-initial-build.md](01-initial-build.md) |
+| 02 | 2026-12-06 | Implementation: real owner details, name fix | [02-owner-details.md](02-owner-details.md) |
 
 Template for new entries: copy `01-initial-build.md`, keep the same headings.

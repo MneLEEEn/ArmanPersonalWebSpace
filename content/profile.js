@@ -5,7 +5,7 @@
  */
 window.SITE_PROFILE = {
   updated: "2026-12-06",
-  // Public email for the contact form (mailto). Example: "azamat.dev@example.com"
+  // Public email for the contact form (mailto). Example: "name@example.com"
   email: null,
   links: [
     { id: "github", label: "GitHub", url: null },

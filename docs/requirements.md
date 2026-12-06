@@ -1,10 +1,10 @@
 # Requirements baseline (draft v0.1)
 
-> Draft prepared with AI assistance. Azamat must review and adjust it before Checkpoint #01.
+> Draft prepared with AI assistance. Arman must review and adjust it before Checkpoint #01.
 
 ## Audience and goals
 - **Audience:** KBTU teachers and TAs (grading), classmates, future internship recruiters.
-- **Goals:** quickly learn who Azamat is, what Azamat studies and can do, and how to get in touch — in kk, ru or en.
+- **Goals:** quickly learn who Arman is, what Arman studies and can do, and how to get in touch — in kk, ru or en.
 
 ## Scope
 **In:** 7 content pages + 404, language switcher, responsive layout, contact form (mailto), privacy statement.
@@ -52,11 +52,11 @@ Free InfinityFree hosting and subdomain, no purchases; static files; deadline 20
 ## User stories and acceptance criteria
 | ID | Story | Acceptance criteria |
 |----|-------|---------------------|
-| US-01 | As a teacher, I want to see Azamat's education so that I can check the required content. | AC-01: **Given** I open the site, **when** I click "Education", **then** I see KBTU, the major and the previous school. |
+| US-01 | As a teacher, I want to see Arman's education so that I can check the required content. | AC-01: **Given** I open the site, **when** I click "Education", **then** I see KBTU, the major and the previous school. |
 | US-02 | As a Kazakh-speaking visitor, I want to read the site in Kazakh. | AC-02: **Given** any page, **when** I press "ҚАЗ", **then** all navigation, headings, text, title and form labels are in Kazakh and `<html lang="kk">`. |
 | US-03 | As a visitor, I want my language to stay when I move between pages. | AC-03: **Given** I chose English, **when** I open another page, **then** it opens in English. |
 | US-04 | As a mobile user, I want to read the site on my phone. | AC-04: **Given** a 360px-wide screen, **when** I open any page, **then** there is no horizontal scroll and the menu is usable. |
-| US-05 | As a recruiter, I want to contact Azamat without seeing private data. | AC-05: **Given** the contact page, **when** I fill in the form correctly and submit, **then** my mail app opens with the message; no phone or address is shown. |
+| US-05 | As a recruiter, I want to contact Arman without seeing private data. | AC-05: **Given** the contact page, **when** I fill in the form correctly and submit, **then** my mail app opens with the message; no phone or address is shown. |
 | US-06 | As a visitor, I want clear errors if I fill the form wrong. | AC-06: **Given** an empty or invalid field, **when** I submit, **then** an error in the current language appears next to it and focus moves to the first invalid field. |
 | US-07 | As a keyboard user, I want to navigate without a mouse. | AC-07: **Given** any page, **when** I press Tab, **then** the "skip to content" link appears first and every control shows a visible focus. |
 

@@ -6,7 +6,7 @@
 window.SITE_CONTENT = window.SITE_CONTENT || {};
 window.SITE_CONTENT.en = {
   site: {
-    name: "azamat.zone",
+    name: "arman.zone",
     langName: "English"
   },
   ui: {
@@ -16,7 +16,7 @@ window.SITE_CONTENT.en = {
     navLabel: "Main menu",
     ticker: "✦ welcome to my little corner of the web ✦ three languages: қазақша · русский · english ✦ handmade, no trackers ✦ thanks for stopping by ✦",
     sideTitle: "webmaster",
-    sideText: "Azamat, a KBTU student. I build this site myself and improve it bit by bit.",
+    sideText: "Arman, a third-year KBTU student. I build this site myself and improve it bit by bit.",
     avatarAlt: "A smiling pixel star, the site's avatar",
     construction: "always a little under construction",
     updatedLabel: "Last updated:",
@@ -38,16 +38,16 @@ window.SITE_CONTENT.en = {
   pages: {
     home: {
       title: "Home",
-      description: "Personal website of Azamat, a KBTU student: studies, projects, hobbies and future plans.",
-      hello: "Hi! I'm Azamat",
+      description: "Personal website of Arman, a KBTU student: studies, projects, hobbies and future plans.",
+      hello: "Hi! I'm Arman",
       intro: "I study at Kazakh-British Technical University (KBTU). This site collects my studies, projects and hobbies, plus where I'm heading next.",
-      about: "TODO: 1–2 sentences about yourself in your own words",
+      about: "I'm a third-year Information Systems student. In my free time I play guitar and dombra, listen to all kinds of music, write code and rice my Linux setup.",
       factsTitle: "Quick facts",
       facts: [
         { label: "University", value: "KBTU, Almaty" },
-        { label: "Major", value: "TODO: major" },
-        { label: "Year", value: "TODO: year of study" },
-        { label: "Interests", value: "TODO: 2–3 interests" }
+        { label: "Major", value: "Information Systems" },
+        { label: "Year", value: "3rd year" },
+        { label: "Interests", value: "guitar & dombra, music, Linux" }
       ],
       exploreTitle: "What's on the site",
       explore: [
@@ -61,15 +61,15 @@ window.SITE_CONTENT.en = {
     },
     education: {
       title: "Education",
-      description: "Azamat's education: KBTU, major and previous school.",
+      description: "Arman's education: KBTU, major and previous school.",
       heading: "Education",
       kbtuTitle: "University",
       kbtuName: "Kazakh-British Technical University (KBTU)",
       kbtuCity: "Almaty, Kazakhstan",
       kbtuRows: [
-        { label: "Major", value: "TODO: major" },
-        { label: "Faculty / school", value: "TODO: KBTU faculty or school" },
-        { label: "Years", value: "TODO: e.g. 2025 — present" }
+        { label: "Major", value: "Information Systems" },
+        { label: "School", value: "School of Information Technologies and Engineering (SITE)" },
+        { label: "Year", value: "3rd year" }
       ],
       kbtuText: "TODO: why you chose KBTU and this major",
       schoolTitle: "Before university",
@@ -82,7 +82,7 @@ window.SITE_CONTENT.en = {
     },
     subjects: {
       title: "Subjects",
-      description: "Subjects Azamat has completed at KBTU, with short descriptions.",
+      description: "Subjects Arman has completed at KBTU, with short descriptions.",
       heading: "Completed subjects",
       intro: "Courses I've completed at KBTU and what they taught me. I don't publish grades.",
       items: [
@@ -94,13 +94,17 @@ window.SITE_CONTENT.en = {
     },
     life: {
       title: "Hobbies",
-      description: "Azamat's hobbies, achievements and extracurricular activities.",
+      description: "Arman's hobbies, achievements and extracurricular activities.",
       heading: "Hobbies and achievements",
       intro: "What I do outside the classroom.",
       hobbiesTitle: "Hobbies",
       hobbies: [
-        { name: "TODO: hobby 1", text: "TODO: a few words about it" },
-        { name: "TODO: hobby 2", text: "TODO: a few words about it" }
+        { name: "Guitar", text: "I play songs by Viktor Tsoi, Linkin Park, Pisse, Deftones, My Chemical Romance, The Killers and Green Day." },
+        { name: "Dombra", text: "I play \"Erke Sylqym\" and \"Kelinshek\"." },
+        { name: "Music", text: "I listen to Mindless Self Indulgence, Nirvana, MF DOOM, IOWA, Playboi Carti, Muse and Skeelo. Lately it's a lot of Eurobeat, thanks to Initial D." },
+        { name: "Films and series", text: "Tokyo Vice, Peaky Blinders, Marvel films, Lanterns and Arcane." },
+        { name: "Military topics", text: "I'm into anything military-related." },
+        { name: "Code and Linux", text: "I love programming and ricing Linux: tuning how my desktop looks and works." }
       ],
       achievementsTitle: "Achievements",
       achievements: [
@@ -113,7 +117,7 @@ window.SITE_CONTENT.en = {
     },
     projects: {
       title: "Projects",
-      description: "Projects by Azamat and evidence of skills.",
+      description: "Projects by Arman and evidence of skills.",
       heading: "Projects",
       intro: "Things I've built alone or with a team. I only link to what is safe to publish.",
       linkLabel: "Open →",
@@ -134,7 +138,7 @@ window.SITE_CONTENT.en = {
     },
     plans: {
       title: "Plans",
-      description: "Azamat's study and career plans.",
+      description: "Arman's study and career plans.",
       heading: "Future plans",
       intro: "Where I want to get to and what I'm doing about it.",
       shortTitle: "Next year",
@@ -148,7 +152,7 @@ window.SITE_CONTENT.en = {
     },
     contact: {
       title: "Contact",
-      description: "How to contact Azamat, and the site's privacy statement.",
+      description: "How to contact Arman, and the site's privacy statement.",
       heading: "Contact",
       intro: "You can reach me through the links below or the form. I don't publish my phone number or address.",
       linksTitle: "Links",
@@ -165,7 +169,7 @@ window.SITE_CONTENT.en = {
       errorMessage: "Your message must be 10–1000 characters long.",
       success: "Opening your email app…",
       noEmail: "The contact email isn't set yet, so the form doesn't work for now.",
-      mailSubject: "Message from azamat.zone",
+      mailSubject: "Message from arman.zone",
       privacyTitle: "Privacy",
       privacy: [
         "The site itself uses no cookies, analytics or trackers. Your chosen language is stored only in your browser's localStorage.",

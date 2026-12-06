@@ -1,6 +1,6 @@
 MIT License (applies to the source code: HTML structure, CSS, JavaScript, tests)
 
-Copyright (c) 2026 Azamat
+Copyright (c) 2026 Arman Akhmetshiev
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -22,4 +22,4 @@ SOFTWARE.
 
 ---
 Personal content (texts in content/*.js) and the pixel-art avatar (assets/*.svg)
-are © 2026 Azamat, all rights reserved.
+are © 2026 Arman Akhmetshiev, all rights reserved.

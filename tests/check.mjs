@@ -1,4 +1,4 @@
-// Static checks for azamat.zone. Run: node tests/check.mjs
+// Static checks for arman.zone. Run: node tests/check.mjs
 // Exit code 1 on any failure. TODO placeholders are reported as warnings.
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";

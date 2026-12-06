@@ -1,5 +1,5 @@
 /*
- * i18n.js — language switching for azamat.zone.
+ * i18n.js — language switching for arman.zone.
  * Reads text from window.SITE_CONTENT[lang] (content/*.js) and fills elements marked with:
  *   data-i18n="path.to.key"            -> textContent
  *   data-i18n-attr="alt:ui.avatarAlt"  -> attributes (";"-separated list)
@@ -12,7 +12,7 @@
 
   var SUPPORTED = ["kk", "ru", "en"];
   var DEFAULT_LANG = "ru";
-  var STORAGE_KEY = "azamat-zone-lang";
+  var STORAGE_KEY = "arman-zone-lang";
   var current = null;
 
   function get(obj, path) {

@@ -20,9 +20,9 @@ Every page also links to every other page through the shared navigation window.
 Desktop (≥ 981px)
 ```
 +-----------------------------------------------------------+
-| ★ azamat.zone                          [ҚАЗ][РУС][ENG]     |
+| ★ arman.zone                          [ҚАЗ][РУС][ENG]     |
 |~~~~~~~~~~~~~~~~~ scrolling ticker ~~~~~~~~~~~~~~~~~~~~~~~~~|
-| +-nav.exe--+  +-C:\AZAMAT\PAGE.HTML------+  +-webmaster-+ |
+| +-nav.exe--+  +-C:\ARMAN\PAGE.HTML------+  +-webmaster-+ |
 | | ☆ Home   |  | H1                       |  | [avatar]  | |
 | | ☆ Educ.. |  | intro                    |  | text      | |
 | | ☆ ...    |  | [card] [card] [card]     |  | blinkies  | |
@@ -34,7 +34,7 @@ Desktop (≥ 981px)
 Mobile (≤ 680px)
 ```
 +----------------------+
-| ★ azamat.zone        |
+| ★ arman.zone        |
 | [ҚАЗ][РУС][ENG]      |
 | ~~~~ ticker ~~~~     |
 | +-nav.exe----------+ |

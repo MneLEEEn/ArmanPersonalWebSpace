@@ -1,6 +1,6 @@
-# azamat.zone — personal website (TSIS #01)
+# arman.zone — personal website (TSIS #01)
 
-Personal website of Azamat, a KBTU student, built for **Software Engineering — TSIS #01**
+Personal website of Arman Akhmetshiev, a 3rd-year Information Systems student at KBTU (SITE), built for **Software Engineering — TSIS #01**
 ("Vibe-Coded Personal Website"). Y2K / old-web look, three languages (Қазақша · Русский · English),
 works on desktop and mobile, no frameworks and no third-party dependencies.
 
@@ -71,5 +71,5 @@ without a reload.
 
 ## License
 
-Code: MIT (see `LICENSE`). Personal texts and the pixel avatar: © Azamat, all rights reserved.
+Code: MIT (see `LICENSE`). Personal texts and the pixel avatar: © Arman Akhmetshiev, all rights reserved.
 No third-party assets, fonts or libraries are used (system fonts only).

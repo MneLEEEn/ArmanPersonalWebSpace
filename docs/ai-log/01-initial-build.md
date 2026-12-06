@@ -52,4 +52,4 @@ Commit `21a0f6f` — "Initial Y2K site: 8 pages, kk/ru/en switcher, tests, docs"
 
 ## Owner's evaluation
 
-_TODO (Azamat): what was good, what was wrong, what you changed yourself._
+_TODO (Arman): what was good, what was wrong, what you changed yourself._
