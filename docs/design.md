@@ -17,34 +17,39 @@ Every page also links to every other page through the shared navigation window.
 
 ## Wireframes (low fidelity)
 
-Desktop (≥ 981px)
+Desktop (≥ 761px), v0.2 "night sky" layout
 ```
-+-----------------------------------------------------------+
-| ★ arman.zone                          [ҚАЗ][РУС][ENG]     |
-|~~~~~~~~~~~~~~~~~ scrolling ticker ~~~~~~~~~~~~~~~~~~~~~~~~~|
-| +-nav.exe--+  +-C:\ARMAN\PAGE.HTML------+  +-webmaster-+ |
-| | ☆ Home   |  | H1                       |  | [avatar]  | |
-| | ☆ Educ.. |  | intro                    |  | text      | |
-| | ☆ ...    |  | [card] [card] [card]     |  | blinkies  | |
-| +----------+  +--------------------------+  +-----------+ |
-|            [88x31][88x31][88x31]  footer                  |
-+-----------------------------------------------------------+
+           tiled pixel-star background
+      +-----------------------------------------+
+      |                  язык: [ҚАЗ][РУС][ENG]  |
+      | +-------------------------------------+ |
+      | |  ☆ arman.zone ☆   (pixel night city) | |
+      | |     tagline                          | |
+      | +-------------------------------------+ |
+      | [☆ home ☆ education ☆ subjects ... ]    |
+      | ~~~~~~~~~~~~~~ ticker ~~~~~~~~~~~~~~~~  |
+      | +--sidebar--+ +--main box------------+  |
+      | | webmaster | | H1                   |  |
+      | | avatar    | | text, cards          |  |
+      | | blinkies  | |                      |  |
+      | +-----------+ +----------------------+  |
+      |        [88x31][88x31][88x31] footer      |
+      +-----------------------------------------+
 ```
 
-Mobile (≤ 680px)
+Mobile (≤ 760px)
 ```
 +----------------------+
-| ★ arman.zone        |
-| [ҚАЗ][РУС][ENG]      |
-| ~~~~ ticker ~~~~     |
-| +-nav.exe----------+ |
-| |[Home ][Educ.   ] | |
-| |[Subj.][Hobbies ] | |
+| язык [ҚАЗ][РУС][ENG] |
 | +------------------+ |
-| +-PAGE.HTML--------+ |
+| | ☆ arman.zone ☆   | |
+| +------------------+ |
+| [nav links, wrapped] |
+| ~~~~ ticker ~~~~     |
+| +-main box---------+ |
 | | H1, text, cards  | |
 | +------------------+ |
-| +-webmaster--------+ |
+| +-sidebar boxes----+ |
 | footer badges        |
 +----------------------+
 ```
@@ -100,9 +105,15 @@ flowchart LR
 |---|----------|-------------|-----------|
 | D-01 | Translations in JS files loaded with `<script>` instead of JSON + `fetch` | JSON + fetch; three copies of each HTML page | Works from `file://` and needs no server; but text is invisible without JavaScript (mitigated by a trilingual `<noscript>` note) and search engines see less text. |
 | D-02 | Plain HTML pages with a duplicated shell (header/nav/footer) | A build tool / templating; PHP includes | Zero tooling, easy to upload by FTP and to explain; but a nav change touches 8 files — mitigated by `tests/check.mjs` comparing navs. |
-| D-03 | All decorations (stars, badges, blinkies, avatar) drawn in CSS/SVG | Downloading GIFs from neocities | No copyright or licensing issues and tiny page weight; less "authentic" than real GIFs. |
+| D-03 | All decorations (banner, background tile, badges, blinkies, avatar) are original CSS / SVG pixel art | Downloading GIFs from neocities | No copyright or licensing issues and tiny page weight; less "authentic" than real GIFs. |
 | D-04 | Contact form uses `mailto:` | PHP `mail()`, third-party form service | InfinityFree disables `mail()` and a third party would receive visitor data; mailto requires the visitor to have a mail app. |
 | D-05 | System fonts only | Pixel web fonts (e.g. from Google Fonts) | Kazakh letters are guaranteed to render and no external requests; less pixel-perfect retro look. |
 
 ## Reused components
 None. No third-party code, fonts or images. All code is under MIT (see `LICENSE`).
+
+## Design change log
+| Version | Change | Why |
+|---------|--------|-----|
+| v0.1 | "Desktop windows" look: three window columns, title bars | First draft from the Y2K references |
+| v0.2 | Night-sky neocities layout: centered 960px container, pixel banner, horizontal nav, sidebar + main box | Owner asked for the style of counting-stars.neocities.org; layout idea and mood only, all art and code original |

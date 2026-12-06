@@ -15,6 +15,7 @@ window.SITE_CONTENT.en = {
     navTitle: "navigation.exe",
     navLabel: "Main menu",
     ticker: "✦ welcome to my little corner of the web ✦ three languages: қазақша · русский · english ✦ handmade, no trackers ✦ thanks for stopping by ✦",
+    tagline: "Arman's little corner of the web",
     sideTitle: "webmaster",
     sideText: "Arman, a third-year KBTU student. I build this site myself and improve it bit by bit.",
     avatarAlt: "A smiling pixel star, the site's avatar",
