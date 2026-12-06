@@ -575,3 +575,72 @@ p { margin: 0 0 1em; }
   .columns { display: block; }
   .box { background: none; border: 0; box-shadow: none; }
 }
+
+/* 14. Animated banner ------------------------------------------------------
+   Original pixel layers on top of banner.png: drifting clouds, sun shimmer,
+   three travellers walking toward the torii, twinkling stars and falling
+   sakura petals (stars/petals are added by js/main.js). All of it stops
+   under prefers-reduced-motion (rule in section 13). */
+.banner-fx { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+
+.banner-clouds {
+  position: absolute;
+  left: 0; top: 0;
+  width: 200%;
+  height: 44.4%;            /* 40 of 90 banner pixels */
+  background: url("../assets/clouds.png") repeat-x 0 0 / 50% 100%;
+  image-rendering: pixelated;
+  animation: clouds 90s linear infinite;
+}
+@keyframes clouds { to { transform: translateX(-50%); } }
+
+.banner-sun {               /* soft glow over the striped sun */
+  position: absolute;
+  left: 66%; top: 28%;
+  width: 13%; aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 200, 120, .35), transparent 65%);
+  animation: sun 5s ease-in-out infinite alternate;
+}
+@keyframes sun { from { opacity: .35; transform: scale(.96); } to { opacity: .9; transform: scale(1.06); } }
+
+.travellers {
+  position: absolute;
+  left: 22%;                 /* resting place when motion is reduced */
+  bottom: 10%;
+  height: 20%;               /* 18 of 90 banner pixels */
+  aspect-ratio: 44 / 18;
+  background: url("../assets/travellers.png") no-repeat 0 0 / 100% 200%;
+  image-rendering: pixelated;
+  animation: walk-frames .6s steps(1) infinite, walk-path 60s linear infinite;
+}
+@keyframes walk-frames { 0% { background-position: 0 0; } 50% { background-position: 0 100%; } }
+@keyframes walk-path { from { left: -16%; } to { left: 104%; } }
+
+.banner-star {
+  position: absolute;
+  width: .35%; aspect-ratio: 1;
+  background: #fff;
+  box-shadow: 0 0 4px #ffd1e8;
+  animation: twinkle-star 2.4s ease-in-out infinite alternate;
+}
+@keyframes twinkle-star { from { opacity: .15; } to { opacity: 1; } }
+
+.petal {
+  position: absolute;
+  top: -4%;
+  width: .55%; aspect-ratio: 1;
+  background: var(--sakura);
+  box-shadow: 1px 1px 0 #e86aa0;
+  animation: petal-fall linear infinite;
+}
+@keyframes petal-fall {
+  0%   { top: -4%;  transform: translateX(0) rotate(0deg); opacity: 0; }
+  10%  { opacity: 1; }
+  50%  { transform: translateX(-2.5vw) rotate(180deg); }
+  100% { top: 104%; transform: translateX(-5vw) rotate(360deg); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .petal { display: none; }
+}

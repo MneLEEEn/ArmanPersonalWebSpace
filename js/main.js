@@ -68,6 +68,32 @@
     if (gh) a.href = gh.url; else a.parentNode.removeChild(a);
   }
 
+  /* Decorative banner animation: twinkling stars + falling sakura petals. */
+  function initBannerFx() {
+    var fx = document.querySelector(".banner-fx");
+    if (!fx) return;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var i, el;
+    for (i = 0; i < 14; i++) {
+      el = document.createElement("span");
+      el.className = "banner-star";
+      el.style.left = (Math.random() * 100).toFixed(1) + "%";
+      el.style.top = (Math.random() * 30).toFixed(1) + "%";
+      el.style.animationDelay = (Math.random() * 3).toFixed(2) + "s";
+      fx.appendChild(el);
+    }
+    if (reduce) return;
+    for (i = 0; i < 16; i++) {
+      el = document.createElement("span");
+      el.className = "petal";
+      el.style.left = (5 + Math.random() * 95).toFixed(1) + "%";
+      el.style.animationDuration = (7 + Math.random() * 7).toFixed(1) + "s";
+      el.style.animationDelay = (-Math.random() * 14).toFixed(1) + "s";
+      fx.appendChild(el);
+    }
+  }
+  initBannerFx();
+
   /* ---------- contact form ---------- */
 
   var form = document.getElementById("contact-form");
