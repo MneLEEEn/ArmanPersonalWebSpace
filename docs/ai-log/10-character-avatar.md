@@ -14,7 +14,7 @@ The reference picture is not committed and was not traced.
 ## Output used
 - New 40×64 avatar drawn pixel by pixel in a PIL script: dark messy hair (no headband), beige hoodie with hands in the
   pocket, **wide** black pants, white/teal sneakers, front of a cream motorcycle, red background.
-- The cigarette smoke was replaced by a pink-white sakura-petal trail (university site, Japanese theme).
+- First version replaced the cigarette smoke with a sakura-petal trail; the owner asked to keep it ("оставь"), so a cigarette with an orange tip and a white smoke trail were added back. Alt text mentions it.
 - `assets/favicon.png` is a crop of the head. Avatar shown at 120×192 px with `image-rendering: pixelated`.
 - Alt text updated in kk/ru/en.
 
