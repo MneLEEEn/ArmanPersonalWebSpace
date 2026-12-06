@@ -38,3 +38,11 @@ _TODO (Arman)_
 
 - Face hidden: hood opening filled with deep shadow, bangs over it, only a sliver of chin and the cigarette visible.
 - Chunkier pixels: drawn at 60×89 (between the first 40×64 and the 80×128 version); motorcycle removed.
+
+## Follow-up prompt 4 (verbatim)
+
+> можешь оставить этого пацана, просто убери машину, сигарету и пусть капюшон надетый буде
+
+- Kept the self-drawn character (hood up, hidden face, no motorcycle) and removed the cigarette and smoke.
+- The owner's reference picture itself is **not** used on the site: its author and license are unknown, and the
+  assignment requires every reused image to be sourced and licensed and the site to be original.
