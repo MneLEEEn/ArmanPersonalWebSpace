@@ -1,0 +1,185 @@
+/*
+ * English site text.
+ * Strings starting with "TODO:" are placeholders and must be replaced with real information.
+ * The key structure must match in kk.js, ru.js and en.js (checked by tests/check.mjs).
+ */
+window.SITE_CONTENT = window.SITE_CONTENT || {};
+window.SITE_CONTENT.en = {
+  site: {
+    name: "azamat.zone",
+    langName: "English"
+  },
+  ui: {
+    skip: "Skip to content",
+    langLabel: "Site language",
+    navTitle: "navigation.exe",
+    navLabel: "Main menu",
+    ticker: "✦ welcome to my little corner of the web ✦ three languages: қазақша · русский · english ✦ handmade, no trackers ✦ thanks for stopping by ✦",
+    sideTitle: "webmaster",
+    sideText: "Azamat, a KBTU student. I build this site myself and improve it bit by bit.",
+    avatarAlt: "A smiling pixel star, the site's avatar",
+    construction: "always a little under construction",
+    updatedLabel: "Last updated:",
+    dateFormat: "{d} {m} {y}",
+    months: ["January","February","March","April","May","June","July","August","September","October","November","December"],
+    footerText: "Handmade with HTML, CSS and JavaScript for the TSIS #01 course project at KBTU.",
+    backToTop: "Back to top ↑",
+    noscript: "Turn on JavaScript to switch languages."
+  },
+  nav: {
+    home: "Home",
+    education: "Education",
+    subjects: "Subjects",
+    life: "Hobbies",
+    projects: "Projects",
+    plans: "Plans",
+    contact: "Contact"
+  },
+  pages: {
+    home: {
+      title: "Home",
+      description: "Personal website of Azamat, a KBTU student: studies, projects, hobbies and future plans.",
+      hello: "Hi! I'm Azamat",
+      intro: "I study at Kazakh-British Technical University (KBTU). This site collects my studies, projects and hobbies, plus where I'm heading next.",
+      about: "TODO: 1–2 sentences about yourself in your own words",
+      factsTitle: "Quick facts",
+      facts: [
+        { label: "University", value: "KBTU, Almaty" },
+        { label: "Major", value: "TODO: major" },
+        { label: "Year", value: "TODO: year of study" },
+        { label: "Interests", value: "TODO: 2–3 interests" }
+      ],
+      exploreTitle: "What's on the site",
+      explore: [
+        { href: "education.html", name: "Education", text: "KBTU, my major and the school I went to before." },
+        { href: "subjects.html", name: "Subjects", text: "Courses I've completed and what they taught me." },
+        { href: "life.html", name: "Hobbies", text: "Hobbies, achievements and life outside class." },
+        { href: "projects.html", name: "Projects", text: "Things I've built alone or with a team." },
+        { href: "plans.html", name: "Plans", text: "Study and career: what comes next." },
+        { href: "contact.html", name: "Contact", text: "How to reach me and how I handle your data." }
+      ]
+    },
+    education: {
+      title: "Education",
+      description: "Azamat's education: KBTU, major and previous school.",
+      heading: "Education",
+      kbtuTitle: "University",
+      kbtuName: "Kazakh-British Technical University (KBTU)",
+      kbtuCity: "Almaty, Kazakhstan",
+      kbtuRows: [
+        { label: "Major", value: "TODO: major" },
+        { label: "Faculty / school", value: "TODO: KBTU faculty or school" },
+        { label: "Years", value: "TODO: e.g. 2025 — present" }
+      ],
+      kbtuText: "TODO: why you chose KBTU and this major",
+      schoolTitle: "Before university",
+      schoolRows: [
+        { label: "School", value: "TODO: school name" },
+        { label: "City", value: "TODO: city" },
+        { label: "Years", value: "TODO: years of study" }
+      ],
+      schoolText: "TODO: what you remember from school, class profile, olympiads"
+    },
+    subjects: {
+      title: "Subjects",
+      description: "Subjects Azamat has completed at KBTU, with short descriptions.",
+      heading: "Completed subjects",
+      intro: "Courses I've completed at KBTU and what they taught me. I don't publish grades.",
+      items: [
+        { name: "TODO: subject name 1", text: "TODO: what you learned in this course" },
+        { name: "TODO: subject name 2", text: "TODO: what you learned in this course" },
+        { name: "TODO: subject name 3", text: "TODO: what you learned in this course" },
+        { name: "TODO: subject name 4", text: "TODO: what you learned in this course" }
+      ]
+    },
+    life: {
+      title: "Hobbies",
+      description: "Azamat's hobbies, achievements and extracurricular activities.",
+      heading: "Hobbies and achievements",
+      intro: "What I do outside the classroom.",
+      hobbiesTitle: "Hobbies",
+      hobbies: [
+        { name: "TODO: hobby 1", text: "TODO: a few words about it" },
+        { name: "TODO: hobby 2", text: "TODO: a few words about it" }
+      ],
+      achievementsTitle: "Achievements",
+      achievements: [
+        { name: "TODO: achievement", text: "TODO: where, when and what exactly" }
+      ],
+      activitiesTitle: "Extracurricular activities",
+      activities: [
+        { name: "TODO: club, volunteering or event", text: "TODO: your role" }
+      ]
+    },
+    projects: {
+      title: "Projects",
+      description: "Projects by Azamat and evidence of skills.",
+      heading: "Projects",
+      intro: "Things I've built alone or with a team. I only link to what is safe to publish.",
+      linkLabel: "Open →",
+      items: [
+        {
+          name: "This website",
+          text: "A personal website in Kazakh, Russian and English, built for TSIS #01 in Software Engineering. No frameworks or third-party libraries.",
+          tech: "HTML · CSS · JavaScript",
+          link: ""
+        },
+        {
+          name: "TODO: project name",
+          text: "TODO: what the project does and what your role was",
+          tech: "TODO: technologies",
+          link: ""
+        }
+      ]
+    },
+    plans: {
+      title: "Plans",
+      description: "Azamat's study and career plans.",
+      heading: "Future plans",
+      intro: "Where I want to get to and what I'm doing about it.",
+      shortTitle: "Next year",
+      short: [
+        { name: "TODO: goal for the next year", text: "TODO: how you plan to reach it" }
+      ],
+      longTitle: "After university",
+      long: [
+        { name: "TODO: career goal", text: "TODO: why this one" }
+      ]
+    },
+    contact: {
+      title: "Contact",
+      description: "How to contact Azamat, and the site's privacy statement.",
+      heading: "Contact",
+      intro: "You can reach me through the links below or the form. I don't publish my phone number or address.",
+      linksTitle: "Links",
+      linkMissing: "TODO: add link",
+      formTitle: "Write to me",
+      formNote: "The form doesn't send anything to a server: it opens your email app with a ready-made message.",
+      nameLabel: "Your name",
+      emailLabel: "Your email",
+      messageLabel: "Message",
+      submit: "Send ✉",
+      errorSummary: "Please check the form fields.",
+      errorName: "Please enter your name (2–80 characters).",
+      errorEmail: "Please enter a valid email, e.g. name@example.com.",
+      errorMessage: "Your message must be 10–1000 characters long.",
+      success: "Opening your email app…",
+      noEmail: "The contact email isn't set yet, so the form doesn't work for now.",
+      mailSubject: "Message from azamat.zone",
+      privacyTitle: "Privacy",
+      privacy: [
+        "The site itself uses no cookies, analytics or trackers. Your chosen language is stored only in your browser's localStorage.",
+        "The InfinityFree host may set a technical cookie to block bots; I don't control or use it.",
+        "The form doesn't collect or store data: you send the email yourself from your own mail app.",
+        "I only publish what I'm comfortable sharing: no phone number, home address, grades or documents."
+      ]
+    },
+    notFound: {
+      title: "Page not found",
+      description: "Error 404: this page doesn't exist.",
+      heading: "404: page not found",
+      text: "This page got lost somewhere in cyberspace. Try the menu or go back home.",
+      back: "← Back home"
+    }
+  }
+};

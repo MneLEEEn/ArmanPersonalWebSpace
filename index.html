@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>azamat.zone</title>
+  <meta name="description" content="">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="content/profile.js" defer></script>
+  <script src="content/kk.js" defer></script>
+  <script src="content/ru.js" defer></script>
+  <script src="content/en.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Skip to content</a>
+  <div class="sky" aria-hidden="true"></div>
+  <noscript>
+    <p class="noscript" lang="en">This site needs JavaScript to show its text. · <span lang="ru">Для показа текста включите JavaScript.</span> · <span lang="kk">Мәтінді көру үшін JavaScript-ті қосыңыз.</span></p>
+  </noscript>
+
+  <header class="taskbar">
+    <a class="logo" href="index.html">
+      <img src="assets/favicon.svg" alt="" width="28" height="28">
+      <span data-i18n="site.name">azamat.zone</span>
+    </a>
+    <div class="lang-switch" role="group" aria-labelledby="lang-label">
+      <span id="lang-label" class="visually-hidden" data-i18n="ui.langLabel">Language</span>
+      <button type="button" data-lang="kk" lang="kk" aria-pressed="false" aria-label="Қазақша">ҚАЗ</button>
+      <button type="button" data-lang="ru" lang="ru" aria-pressed="false" aria-label="Русский">РУС</button>
+      <button type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="English">ENG</button>
+    </div>
+  </header>
+
+  <div class="ticker" aria-hidden="true"><p data-i18n="ui.ticker"></p></div>
+
+  <div class="layout">
+    <nav class="window nav-window" data-i18n-attr="aria-label:ui.navLabel">
+      <div class="titlebar"><span data-i18n="ui.navTitle">navigation.exe</span><span class="tb-buttons" aria-hidden="true"><i></i><i></i><i></i></span></div>
+      <ul class="nav-list">
+          <li><a href="index.html" data-i18n="nav.home" aria-current="page">home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">education</a></li>
+          <li><a href="subjects.html" data-i18n="nav.subjects">subjects</a></li>
+          <li><a href="life.html" data-i18n="nav.life">life</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">projects</a></li>
+          <li><a href="plans.html" data-i18n="nav.plans">plans</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">contact</a></li>
+      </ul>
+    </nav>
+
+    <main id="main" class="window main-window" tabindex="-1">
+      <div class="titlebar" aria-hidden="true"><span>C:\AZAMAT\INDEX.HTML</span><span class="tb-buttons"><i></i><i></i><i></i></span></div>
+      <div class="window-body">
+        <section class="hero" aria-labelledby="hello">
+          <img class="avatar" src="assets/avatar.svg" width="96" height="96" alt="" data-i18n-attr="alt:ui.avatarAlt">
+          <div>
+            <h1 id="hello" data-i18n="pages.home.hello"></h1>
+            <p class="lead" data-i18n="pages.home.intro"></p>
+            <p data-i18n="pages.home.about"></p>
+          </div>
+        </section>
+        <section aria-labelledby="facts-title">
+          <h2 id="facts-title" data-i18n="pages.home.factsTitle"></h2>
+          <dl class="facts" data-i18n-list="pages.home.facts"><template><div class="fact"><dt data-field="label"></dt><dd data-field="value"></dd></div></template></dl>
+        </section>
+        <section aria-labelledby="explore-title">
+          <h2 id="explore-title" data-i18n="pages.home.exploreTitle"></h2>
+          <ul class="cards" data-i18n-list="pages.home.explore"><template><li class="card"><a data-field-href="href"><span data-field="name"></span></a><p data-field="text"></p></li></template></ul>
+        </section>
+      </div>
+    </main>
+
+    <aside class="window side-window" aria-labelledby="side-title">
+      <div class="titlebar"><span id="side-title" data-i18n="ui.sideTitle">webmaster</span><span class="tb-buttons" aria-hidden="true"><i></i><i></i><i></i></span></div>
+      <div class="window-body">
+        <img class="avatar" src="assets/avatar.svg" width="96" height="96" alt="" data-i18n-attr="alt:ui.avatarAlt">
+        <p class="side-text" data-i18n="ui.sideText"></p>
+        <p class="updated"><span data-i18n="ui.updatedLabel"></span> <time id="updated-date"></time></p>
+        <div class="blinkies" aria-hidden="true">
+          <span class="blinkie b1">★ KBTU ★ 2026 ★</span>
+          <span class="blinkie b2">&lt;html&gt; ♥ &lt;/css&gt;</span>
+          <span class="blinkie b3">ҚАЗ · РУС · ENG</span>
+        </div>
+        <p class="construction"><span data-i18n="ui.construction"></span></p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <ul class="badges" aria-hidden="true">
+      <li class="badge c1"><b>✦</b><span>made by hand</span></li>
+      <li class="badge c2"><b>Ü</b><span>UTF-8 inside</span></li>
+      <li class="badge c3"><b>3</b><span>kk ru en</span></li>
+      <li class="badge c4"><b>▣</b><span>mobile ok</span></li>
+      <li class="badge c5"><b>∅</b><span>no trackers</span></li>
+    </ul>
+    <p data-i18n="ui.footerText"></p>
+    <p>© 2026 azamat.zone · <a href="#main" data-i18n="ui.backToTop">↑</a></p>
+  </footer>
+</body>
+</html>

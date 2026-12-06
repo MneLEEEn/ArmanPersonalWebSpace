@@ -1,0 +1,10 @@
+# AI log
+
+Every meaningful exchange with an AI assistant, in order. Required by TSIS #01 (T4, T7):
+exact prompt, tool and model, date, what was used, problems found, changes made, how it was verified.
+
+| # | Date | Stage | File |
+|---|------|-------|------|
+| 01 | 2026-12-06 | Planning + implementation: first usable version | [01-initial-build.md](01-initial-build.md) |
+
+Template for new entries: copy `01-initial-build.md`, keep the same headings.

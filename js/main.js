@@ -1,0 +1,135 @@
+/*
+ * main.js — page behaviour that is not translation:
+ * "last updated" date, contact links and the contact form (validation + mailto).
+ * Re-runs on every "langchange" event fired by i18n.js.
+ */
+(function () {
+  "use strict";
+
+  var profile = window.SITE_PROFILE || { links: [] };
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  function renderUpdated(dict) {
+    var el = document.getElementById("updated-date");
+    if (!el || !profile.updated) return;
+    // Formatted by hand: some browsers have no Kazakh locale data for toLocaleDateString.
+    var parts = profile.updated.split("-").map(Number);
+    el.setAttribute("datetime", profile.updated);
+    el.textContent = dict.ui.dateFormat
+      .replace("{y}", parts[0])
+      .replace("{m}", dict.ui.months[parts[1] - 1])
+      .replace("{d}", parts[2]);
+  }
+
+  function renderContactLinks(dict) {
+    var list = document.getElementById("contact-links");
+    if (!list) return;
+    list.textContent = "";
+    profile.links.forEach(function (link) {
+      var li = document.createElement("li");
+      li.className = "contact-link contact-" + link.id;
+      if (link.url) {
+        var a = document.createElement("a");
+        a.href = link.url;
+        a.rel = "noopener noreferrer me";
+        a.target = "_blank";
+        a.textContent = link.label;
+        li.appendChild(a);
+      } else {
+        var name = document.createElement("strong");
+        name.textContent = link.label + ": ";
+        var todo = document.createElement("span");
+        todo.className = "todo";
+        todo.textContent = dict.pages.contact.linkMissing;
+        li.appendChild(name);
+        li.appendChild(todo);
+      }
+      list.appendChild(li);
+    });
+  }
+
+  /* ---------- contact form ---------- */
+
+  var form = document.getElementById("contact-form");
+  var dictRef = null;
+
+  function setError(input, message) {
+    var errorEl = document.getElementById(input.id + "-error");
+    input.setAttribute("aria-invalid", message ? "true" : "false");
+    if (errorEl) errorEl.textContent = message || "";
+  }
+
+  function validate() {
+    var c = dictRef.pages.contact;
+    var name = form.elements.name;
+    var email = form.elements.email;
+    var message = form.elements.message;
+    var nameVal = name.value.trim();
+    var emailVal = email.value.trim();
+    var msgVal = message.value.trim();
+    var firstInvalid = null;
+
+    var nameOk = nameVal.length >= 2 && nameVal.length <= 80;
+    setError(name, nameOk ? "" : c.errorName);
+    if (!nameOk) firstInvalid = firstInvalid || name;
+
+    var emailOk = EMAIL_RE.test(emailVal) && emailVal.length <= 120;
+    setError(email, emailOk ? "" : c.errorEmail);
+    if (!emailOk) firstInvalid = firstInvalid || email;
+
+    var msgOk = msgVal.length >= 10 && msgVal.length <= 1000;
+    setError(message, msgOk ? "" : c.errorMessage);
+    if (!msgOk) firstInvalid = firstInvalid || message;
+
+    return { ok: !firstInvalid, first: firstInvalid, name: nameVal, email: emailVal, message: msgVal };
+  }
+
+  function setStatus(text, kind) {
+    var status = document.getElementById("form-status");
+    status.textContent = text;
+    status.className = "form-status" + (kind ? " is-" + kind : "");
+  }
+
+  if (form) {
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var c = dictRef.pages.contact;
+      var result = validate();
+      if (!result.ok) {
+        setStatus(c.errorSummary, "error");
+        result.first.focus();
+        return;
+      }
+      if (!profile.email) {
+        setStatus(c.noEmail, "error");
+        return;
+      }
+      var body = result.message + "\n\n— " + result.name + " <" + result.email + ">";
+      var href = "mailto:" + encodeURIComponent(profile.email) +
+        "?subject=" + encodeURIComponent(c.mailSubject) +
+        "&body=" + encodeURIComponent(body);
+      setStatus(c.success, "ok");
+      window.location.href = href;
+    });
+  }
+
+  document.addEventListener("langchange", function (event) {
+    dictRef = event.detail.dict;
+    renderUpdated(event.detail.dict);
+    renderContactLinks(dictRef);
+    if (form) {
+      // Re-translate any visible errors after a language switch.
+      var hasErrors = form.querySelector('[aria-invalid="true"]');
+      if (hasErrors) { validate(); setStatus(dictRef.pages.contact.errorSummary, "error"); }
+      else setStatus("", "");
+    }
+  });
+
+  // i18n.js runs before this file and has already fired the first langchange,
+  // so render once with the current language.
+  if (window.I18N && window.I18N.current()) {
+    document.dispatchEvent(new CustomEvent("langchange", {
+      detail: { lang: window.I18N.current(), dict: window.SITE_CONTENT[window.I18N.current()] }
+    }));
+  }
+})();
