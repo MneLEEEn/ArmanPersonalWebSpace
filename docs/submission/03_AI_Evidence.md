@@ -253,18 +253,19 @@ debugging and testing.
 > **Что сделал:**
 > - Добавил в `.htaccess` редирект http→https и заголовки безопасности.
 > - Написал 17 браузерных тестов, все проходят. Один из них нашёл баг: на телефоне шириной 360 px баннер растягивал страницу вбок. Исправил.
-> - Подготовил `01_Report.pdf`, `03_AI_Evidence.pdf` и `04_Demo.txt`. Они на английском; если курс требует русский, скажи, переведу.
+> - Подготовил `01_Report`, `03_AI_Evidence` (в PDF и в Word для правок) и `04_Demo.txt`. Они на английском; если курс требует русский, скажи, переведу.
 > - Собрал новый `arman-site-htdocs.zip`. Залей его с заменой файлов, иначе редирект и исправление для телефонов на сайте не появятся.
 >
 > **Что нужно от тебя до 23:59** (в отчёте эти места помечены [ARMAN]):
-> 1. Пройти чек-лист L01–L07 на живом сайте и сделать скриншоты: замок HTTPS, по странице на каждом языке, вид с телефона.
-> 2. Дать сайт кому-нибудь и записать, что получилось (M01–M04).
-> 3. Переписать рефлексию своими словами. Черновик на 560 слов уже есть.
-> 4. Вписать отзывы преподавателя на чекпоинтах, создать релиз v1.0 в GitHub и сохранить Markdown в PDF заново (или прислать мне правки, я пересоберу).
+> 1. Репозиторий приватный, и проверяющие его не откроют. Сделай его публичным или добавь их в Collaborators.
+> 2. Пройти чек-лист L01–L07 на живом сайте и сделать скриншоты: замок HTTPS, по странице на каждом языке, вид с телефона.
+> 3. Дать сайт кому-нибудь и записать, что получилось (M01–M04).
+> 4. Переписать рефлексию своими словами. Черновик на 560 слов уже есть.
+> 5. Вписать отзывы преподавателя на чекпоинтах и создать релиз v1.0 в GitHub. Правь DOCX и сохраняй в PDF, или присылай правки мне, я пересоберу.
 
 ## Evaluation
 
-- **Output used:** Commit `948627a`: `.htaccess` HTTPS redirect and security headers, `tests/e2e.mjs` (17 browser tests), banner fix for 360 px phones; later commit with `docs/submission/`. Review findings A1–A4, C1–C2, R1–R3 are listed in the report, section 7.3.
+- **Output used:** Commit `948627a`: `.htaccess` HTTPS redirect and security headers, `tests/e2e.mjs` (17 browser tests), banner fix for 360 px phones; commit `b2c4993` and the next one with `docs/submission/`. Review findings A1–A4, C1–C2, R1–R3 are listed in the report, section 7.3.
 - **Problems found and changes:** The live site could not be fetched from the AI's cloud environment (proxy 403, InfinityFree anti-bot page), so live checks are left to me. Test T10 failed at first: page 604 px wide on a 360 px screen because `aspect-ratio` plus `min-height` widened the banner; fixed with a fixed banner height on phones.
 - **Verification:** `node tests/e2e.mjs` 17/17 passed, `node tests/check.mjs` passed, 360 px screenshot checked.
 - **My evaluation:** [ARMAN: after uploading the new zip, check the live site with the L01–L07 list and write what you found here.]
