@@ -32,6 +32,7 @@
     </div>
 
     <header class="banner">
+      <span class="banner-kanji" lang="ja" aria-hidden="true"><span>星</span><span>空</span><span>の</span><span>夢</span></span>
       <a class="banner-link" href="index.html">
         <span class="banner-title"><span class="star" aria-hidden="true">☆</span> <span data-i18n="site.name">arman.zone</span> <span class="star" aria-hidden="true">☆</span></span>
         <span class="banner-sub" data-i18n="ui.tagline"></span>
@@ -89,31 +90,50 @@
         </section>
       </main>
 
-      <aside class="sidebar" aria-labelledby="side-title">
-        <div class="box">
+      <aside class="sidebar sidebar-left" aria-labelledby="updates-title">
+        <section class="box">
+          <h2 id="updates-title" class="box-title" data-i18n="ui.updatesTitle">updates</h2>
+          <ul class="updates" data-i18n-list="ui.updates"><template><li><span class="date" data-field="date"></span> <span data-field="text"></span></li></template></ul>
+        </section>
+        <ul class="badges box" aria-hidden="true">
+          <li class="badge c1"><b>✦</b><span>made by hand</span></li>
+          <li class="badge c2"><b>Ü</b><span>UTF-8 inside</span></li>
+          <li class="badge c3"><b>3</b><span>kk ru en</span></li>
+          <li class="badge c4"><b>▣</b><span>mobile ok</span></li>
+          <li class="badge c5"><b>∅</b><span>no trackers</span></li>
+          <li class="badge c6"><b>桜</b><span>sakura mode</span></li>
+        </ul>
+      </aside>
+
+      <aside class="sidebar sidebar-right" aria-labelledby="side-title">
+        <section class="box">
           <h2 id="side-title" class="box-title" data-i18n="ui.sideTitle">webmaster</h2>
           <img class="avatar" src="assets/avatar.svg" width="96" height="96" alt="" data-i18n-attr="alt:ui.avatarAlt">
           <p class="side-text" data-i18n="ui.sideText"></p>
           <p class="updated"><span data-i18n="ui.updatedLabel"></span> <time id="updated-date"></time></p>
-        </div>
+        </section>
+        <section class="box" aria-labelledby="now-title">
+          <h2 id="now-title" class="box-title" data-i18n="ui.nowTitle">now</h2>
+          <ul class="now-list" data-i18n-list="ui.now"><template><li data-field="."></li></template></ul>
+        </section>
+        <section class="box kanji-box" id="kanji-of-day" aria-labelledby="kanji-title">
+          <h2 id="kanji-title" class="box-title" data-i18n="ui.kanjiTitle">kanji</h2>
+          <p class="kanji-big" lang="ja"></p>
+          <p class="kanji-reading"></p>
+          <p class="kanji-meaning"></p>
+        </section>
         <div class="box blinkies" aria-hidden="true">
-          <span class="blinkie b1">★ KBTU ★ 2026 ★</span>
+          <span class="blinkie b1">★ 星 ★ KBTU ★</span>
           <span class="blinkie b2">&lt;html&gt; ♥ &lt;/css&gt;</span>
           <span class="blinkie b3">ҚАЗ · РУС · ENG</span>
-          <span class="blinkie b4">☾ night owl ☾</span>
+          <span class="blinkie b4">夜 night owl 夜</span>
         </div>
         <p class="construction"><span data-i18n="ui.construction"></span></p>
       </aside>
     </div>
 
     <footer class="site-footer">
-      <ul class="badges" aria-hidden="true">
-        <li class="badge c1"><b>✦</b><span>made by hand</span></li>
-        <li class="badge c2"><b>Ü</b><span>UTF-8 inside</span></li>
-        <li class="badge c3"><b>3</b><span>kk ru en</span></li>
-        <li class="badge c4"><b>▣</b><span>mobile ok</span></li>
-        <li class="badge c5"><b>∅</b><span>no trackers</span></li>
-      </ul>
+      <p><a id="footer-github" href="#" rel="noopener noreferrer me" target="_blank">☆ <span data-i18n="ui.githubFooter">GitHub</span> ☆</a></p>
       <p data-i18n="ui.footerText"></p>
       <p>© 2026 Arman Akhmetshiev · <a href="#main" data-i18n="ui.backToTop">↑</a></p>
     </footer>

@@ -16,6 +16,29 @@ window.SITE_CONTENT.en = {
     navLabel: "Main menu",
     ticker: "✦ welcome to my little corner of the web ✦ three languages: қазақша · русский · english ✦ handmade, no trackers ✦ thanks for stopping by ✦",
     tagline: "Arman's little corner of the web",
+    updatesTitle: "updates",
+    updates: [
+      { date: "06.12.2026", text: "New design: sunset, Fuji, sakura and a torii gate" },
+      { date: "06.12.2026", text: "Added subjects, projects and plans" },
+      { date: "06.12.2026", text: "Site opened: 7 pages in three languages" }
+    ],
+    nowTitle: "now",
+    now: [
+      "listening to Eurobeat (thanks, Initial D)",
+      "studying machine learning and cybersecurity",
+      "planning Work and Travel in the USA"
+    ],
+    kanjiTitle: "kanji of the day",
+    kanji: [
+      { k: "星", reading: "hoshi", meaning: "star" },
+      { k: "夢", reading: "yume", meaning: "dream (in Kazakh: “arman”)" },
+      { k: "夜", reading: "yoru", meaning: "night" },
+      { k: "音楽", reading: "ongaku", meaning: "music" },
+      { k: "桜", reading: "sakura", meaning: "cherry blossom" },
+      { k: "山", reading: "yama", meaning: "mountain" },
+      { k: "道", reading: "michi", meaning: "way, path" }
+    ],
+    githubFooter: "my GitHub",
     sideTitle: "webmaster",
     sideText: "Arman, a third-year KBTU student. I build this site myself and improve it bit by bit.",
     avatarAlt: "A smiling pixel star, the site's avatar",

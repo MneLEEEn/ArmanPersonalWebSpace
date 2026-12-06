@@ -117,3 +117,4 @@ None. No third-party code, fonts or images. All code is under MIT (see `LICENSE`
 |---------|--------|-----|
 | v0.1 | "Desktop windows" look: three window columns, title bars | First draft from the Y2K references |
 | v0.2 | Night-sky neocities layout: centered 960px container, pixel banner, horizontal nav, sidebar + main box | Owner asked for the style of counting-stars.neocities.org; layout idea and mood only, all art and code original |
+| v0.3 | Dusk-red three-column layout (updates · main · webmaster/now/kanji), wide pixel banner, blue nav, monospace text, maroon box headers with pink glow; Japanese motifs: banner with a Fuji-like mountain, sakura and torii, faint 星/夢 kanji tile, vertical 星空の夢, "kanji of the day" box | Owner sent screenshots of counting-stars and asked for Japan-related art. Layout and mood follow the reference; banner, tile, kanji choices, texts and code are original (the reference uses 忍耐 and third-party GIFs — not reused) |

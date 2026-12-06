@@ -1,4 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" shape-rendering="crispEdges">
-<!-- Original tile for arman.zone -->
-<rect width="48" height="48" fill="#0a0d24"/><rect x="5" y="7" width="1" height="1" fill="#3b4a8f"/><rect x="30" y="4" width="1" height="1" fill="#ffffff"/><rect x="41" y="22" width="1" height="1" fill="#5a6bb8"/><rect x="17" y="30" width="1" height="1" fill="#ffe9a8"/><rect x="8" y="42" width="1" height="1" fill="#3b4a8f"/><rect x="35" y="39" width="1" height="1" fill="#bfe3ff"/><rect x="24" y="16" width="1" height="1" fill="#2c376e"/><rect x="17" y="29" width="1" height="1" fill="#ffe9a8"/><rect x="17" y="31" width="1" height="1" fill="#ffe9a8"/><rect x="16" y="30" width="1" height="1" fill="#ffe9a8"/><rect x="18" y="30" width="1" height="1" fill="#ffe9a8"/><rect x="17" y="30" width="1" height="1" fill="#ffe9a8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120">
+<!-- Original tile for arman.zone: faint kanji 星 (star) and 夢 (dream) -->
+<rect width="120" height="120" fill="#0d0a0e"/>
+<g font-family="'Yu Gothic','MS Gothic','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="26" fill="#3a1424">
+<text x="14" y="42">星</text>
+<text x="74" y="102">夢</text>
+</g>
 </svg>

@@ -50,6 +50,24 @@
     });
   }
 
+  function renderKanji(dict) {
+    var box = document.getElementById("kanji-of-day");
+    if (!box || !dict.ui.kanji || !dict.ui.kanji.length) return;
+    // Same kanji for everyone on a given day; changes daily.
+    var day = Math.floor(Date.now() / 86400000);
+    var item = dict.ui.kanji[day % dict.ui.kanji.length];
+    box.querySelector(".kanji-big").textContent = item.k;
+    box.querySelector(".kanji-reading").textContent = item.reading;
+    box.querySelector(".kanji-meaning").textContent = item.meaning;
+  }
+
+  function renderGithubFooter() {
+    var a = document.getElementById("footer-github");
+    if (!a) return;
+    var gh = profile.links.filter(function (l) { return l.id === "github" && l.url; })[0];
+    if (gh) a.href = gh.url; else a.parentNode.removeChild(a);
+  }
+
   /* ---------- contact form ---------- */
 
   var form = document.getElementById("contact-form");
@@ -119,6 +137,8 @@
     dictRef = event.detail.dict;
     renderUpdated(event.detail.dict);
     renderContactLinks(dictRef);
+    renderKanji(dictRef);
+    renderGithubFooter();
     if (form) {
       // Re-translate any visible errors after a language switch.
       var hasErrors = form.querySelector('[aria-invalid="true"]');
