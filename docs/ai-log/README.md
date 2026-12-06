@@ -14,5 +14,6 @@ exact prompt, tool and model, date, what was used, problems found, changes made,
 | 07 | 2026-12-06 | Design: restyle in the mood of counting-stars (original art) | [07-restyle.md](07-restyle.md) |
 | 08 | 2026-12-06 | Design: 3 columns like the reference, original Japanese pixel art, kanji of the day | [08-japan-restyle.md](08-japan-restyle.md) |
 | 09 | 2026-12-06 | Design: guitar avatar instead of the star | [09-avatar.md](09-avatar.md) |
+| 10 | 2026-12-06 | Design: pixel character avatar from the owner's reference | [10-character-avatar.md](10-character-avatar.md) |
 
 Template for new entries: copy `01-initial-build.md`, keep the same headings.

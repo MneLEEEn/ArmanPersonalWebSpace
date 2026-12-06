@@ -257,9 +257,10 @@ p { margin: 0 0 1em; }
 .hero { display: flex; gap: 1.1rem; align-items: center; margin-bottom: .5rem; }
 .avatar {
   flex-shrink: 0;
-  width: 96px;
-  height: 96px;
-  padding: 6px;
+  width: 120px;
+  height: auto;
+  aspect-ratio: 40 / 64;
+  padding: 0;
   background: #2a0f22;
   border: 1px solid var(--line-hi);
   image-rendering: pixelated;
