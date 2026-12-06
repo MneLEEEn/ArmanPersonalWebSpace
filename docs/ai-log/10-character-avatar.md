@@ -31,3 +31,10 @@ _TODO (Arman)_
 - Redrawn at 80×128 (was 40×64) with `ImageDraw` ellipses/rounded shapes instead of rectangles, hood up with bangs
   under it, drawstrings, pocket, folds on the wide pants, 1-px dark outline around character and motorcycle.
 - Cigarette and smoke kept as the owner asked. Favicon re-cropped from the hooded head.
+
+## Follow-up prompt 3 (verbatim)
+
+> посмотри этот референс, лица не видно, пусть также будет. и более пиксельный формат и убери машину сзади
+
+- Face hidden: hood opening filled with deep shadow, bangs over it, only a sliver of chin and the cigarette visible.
+- Chunkier pixels: drawn at 60×89 (between the first 40×64 and the 80×128 version); motorcycle removed.
