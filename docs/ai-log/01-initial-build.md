@@ -23,7 +23,7 @@ Context given to the assistant: the assignment PDF `Lesson #14 - Software Engine
 
 ## First usable output
 
-Commit `FIRST_COMMIT` — "Initial Y2K site: 8 pages, kk/ru/en switcher, tests, docs".
+Commit `21a0f6f` — "Initial Y2K site: 8 pages, kk/ru/en switcher, tests, docs".
 
 - 8 pages: home, education, subjects, life, projects, plans, contact, 404
 - `content/{kk,ru,en}.js` + `content/profile.js` — text separated from HTML
