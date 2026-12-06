@@ -41,7 +41,7 @@ window.SITE_CONTENT.en = {
     githubFooter: "my GitHub",
     sideTitle: "webmaster",
     sideText: "Arman, a third-year KBTU student. I build this site myself and improve it bit by bit.",
-    avatarAlt: "A smiling pixel star, the site's avatar",
+    avatarAlt: "A red pixel-art electric guitar among sakura petals, the site's avatar",
     construction: "always a little under construction",
     updatedLabel: "Last updated:",
     dateFormat: "{d} {m} {y}",

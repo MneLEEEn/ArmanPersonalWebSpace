@@ -26,7 +26,7 @@ content/        all text (content is separate from presentation)
 js/i18n.js      language switcher: fills [data-i18n], [data-i18n-attr], [data-i18n-list]
 js/main.js      contact links, contact form validation + mailto, "last updated" date
 css/style.css   all styles (Y2K theme, responsive layout, reduced-motion support)
-assets/         original pixel art: avatar/favicon (SVG), banner.png, kanji tile
+assets/         original pixel art: avatar.png (also the favicon), banner.png, kanji tile
 tests/check.mjs static checks (translations, links, a11y basics, privacy)
 docs/           requirements, design notes, AI prompt log
 ```
