@@ -16,5 +16,6 @@ exact prompt, tool and model, date, what was used, problems found, changes made,
 | 09 | 2026-12-06 | Design: guitar avatar instead of the star | [09-avatar.md](09-avatar.md) |
 | 10 | 2026-12-06 | Design: pixel character avatar from the owner's reference | [10-character-avatar.md](10-character-avatar.md) |
 | 11 | 2026-12-06 | Design: animated banner, three original travellers (instead of copyrighted characters) | [11-animated-banner.md](11-animated-banner.md) |
+| 12 | 2026-12-06 | Content + design: "about me" list, links badges | [12-about-me.md](12-about-me.md) |
 
 Template for new entries: copy `01-initial-build.md`, keep the same headings.

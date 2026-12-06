@@ -40,7 +40,8 @@ window.SITE_CONTENT.en = {
     ],
     githubFooter: "my GitHub",
     pauseAnim: "Pause or play the animation",
-    sideTitle: "webmaster",
+    sideTitle: "hi there!",
+    linksTitle: "links",
     sideText: "Arman, a third-year KBTU student. I build this site myself and improve it bit by bit.",
     avatarAlt: "A red pixel-art electric guitar among sakura petals, the site's avatar",
     construction: "always a little under construction",
@@ -67,12 +68,13 @@ window.SITE_CONTENT.en = {
       hello: "Hi! I'm Arman",
       intro: "I study at Kazakh-British Technical University (KBTU). This site collects my studies, projects and hobbies, plus where I'm heading next.",
       about: "I'm a third-year Information Systems student. In my free time I play guitar and dombra, listen to all kinds of music, write code and rice my Linux setup.",
-      factsTitle: "Quick facts",
+      factsTitle: "about me",
       facts: [
-        { label: "University", value: "KBTU, Almaty" },
-        { label: "Major", value: "Information Systems" },
-        { label: "Year", value: "3rd year" },
-        { label: "Interests", value: "guitar & dombra, music, Linux" }
+        { label: "Name", value: "Arman, but you can call me Areke" },
+        { label: "Age", value: "21" },
+        { label: "Born in", value: "Russia" },
+        { label: "Studying", value: "KBTU, Information Systems, 3rd year" },
+        { label: "Interests", value: "guitar & dombra, music, code, Linux" }
       ],
       exploreTitle: "What's on the site",
       explore: [

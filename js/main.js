@@ -50,6 +50,30 @@
     });
   }
 
+  function renderSideLinks() {
+    var list = document.getElementById("side-links");
+    if (!list || list.children.length) return;
+    var labels = { github: "GitHub", telegram: "Telegram", email: "E-mail" };
+    var icons = { github: "</>", telegram: "✈", email: "✉" };
+    profile.links.forEach(function (link) {
+      if (!link.url) return;
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.className = "link-badge link-" + link.id;
+      a.href = link.url;
+      if (/^https?:/.test(link.url)) { a.target = "_blank"; a.rel = "noopener noreferrer me"; }
+      var icon = document.createElement("b");
+      icon.setAttribute("aria-hidden", "true");
+      icon.textContent = icons[link.id] || "★";
+      var text = document.createElement("span");
+      text.textContent = labels[link.id] || link.label;
+      a.appendChild(icon);
+      a.appendChild(text);
+      li.appendChild(a);
+      list.appendChild(li);
+    });
+  }
+
   function renderKanji(dict) {
     var box = document.getElementById("kanji-of-day");
     if (!box || !dict.ui.kanji || !dict.ui.kanji.length) return;
@@ -182,6 +206,7 @@
     renderUpdated(event.detail.dict);
     renderContactLinks(dictRef);
     renderKanji(dictRef);
+    renderSideLinks();
     renderGithubFooter();
     if (form) {
       // Re-translate any visible errors after a language switch.

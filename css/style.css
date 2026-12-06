@@ -665,3 +665,42 @@ p { margin: 0 0 1em; }
   cursor: pointer;
 }
 .banner-pause:hover { background: var(--bar); }
+
+/* 15. About-me profile list and link badges -------------------------------- */
+.about h1 { text-transform: uppercase; }
+.profile { margin: 0 0 1.2rem; padding-left: clamp(0rem, 3vw, 2rem); }
+.profile div { margin: 0 0 .55em; }
+.profile dt, .profile dd { display: inline; margin: 0; }
+.profile dt { color: var(--date); font-weight: 700; }
+
+.link-badges {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 88px);
+  justify-content: center;
+  gap: 6px;
+}
+.link-badge {
+  width: 88px;
+  height: 31px;
+  display: grid;
+  grid-template-columns: 26px 1fr;
+  align-items: stretch;
+  font: 700 10px/1 var(--font-head);
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid #000;
+  outline: 1px solid rgba(255, 255, 255, .7);
+  outline-offset: -3px;
+}
+.link-badge b, .link-badge span { display: grid; place-items: center; }
+.link-badge b { font-size: 13px; }
+.link-github   { background: #e9e4e8; color: #111; }
+.link-github b { background: #111; color: #fff; }
+.link-telegram   { background: #2aa3e0; color: #fff; }
+.link-telegram b { background: #fff; color: #2aa3e0; }
+.link-email   { background: var(--red); color: #fff; }
+.link-email b { background: #1a0710; color: var(--sakura); }
+.link-badge:hover { filter: brightness(1.15); color: inherit; }
