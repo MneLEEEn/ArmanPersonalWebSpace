@@ -129,10 +129,34 @@ window.SITE_CONTENT.ru = {
           link: ""
         },
         {
-          name: "TODO: название проекта",
-          text: "TODO: что делает проект и какая была моя роль",
+          name: "Family Budget Tracker",
+          text: "Командный проект: общий семейный бюджет. Члены семьи записывают доходы и расходы и сразу видят общий баланс, а администратор задаёт лимиты по категориям и смотрит журнал действий. Интерфейс на трёх языках.",
+          tech: "Python · Streamlit · PostgreSQL / SQLite",
+          link: "https://github.com/NoName376/basics-IS-project"
+        },
+        {
+          name: "Fairly — приложение для прокторинга",
+          text: "TODO: что делает и какая была моя роль",
           tech: "TODO: технологии",
           link: ""
+        },
+        {
+          name: "Uni Portal",
+          text: "Учебный портал с ролями студента, преподавателя и администратора: курсы, вход по JWT-токенам, REST API.",
+          tech: "Django REST Framework · Angular",
+          link: "https://github.com/1he0den/uni-portal"
+        },
+        {
+          name: "Smart Campus",
+          text: "Проверка свободных аудиторий в кампусе: фильтры по вместимости и оборудованию, правила бронирования и автоматические тесты.",
+          tech: "React · TypeScript · Vite · Tailwind CSS · Vitest",
+          link: "https://github.com/MneLEEEn/smart-campus-checker"
+        },
+        {
+          name: "Midnight Rampage",
+          text: "Командная игра на движке Unity.",
+          tech: "Unity · C#",
+          link: "https://github.com/nurbolik/Project-Midnight-Rampage-"
         }
       ]
     },

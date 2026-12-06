@@ -31,8 +31,10 @@
       if (link.url) {
         var a = document.createElement("a");
         a.href = link.url;
-        a.rel = "noopener noreferrer me";
-        a.target = "_blank";
+        if (/^https?:/.test(link.url)) {
+          a.rel = "noopener noreferrer me";
+          a.target = "_blank";
+        }
         a.textContent = link.label;
         li.appendChild(a);
       } else {

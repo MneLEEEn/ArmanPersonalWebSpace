@@ -6,8 +6,9 @@
 window.SITE_PROFILE = {
   updated: "2026-12-06",
   // Public email for the contact form (mailto). Example: "name@example.com"
-  email: null,
+  email: "a_akhmetshiev@kbtu.kz",
   links: [
+    { id: "email", label: "a_akhmetshiev@kbtu.kz", url: "mailto:a_akhmetshiev@kbtu.kz" },
     { id: "github", label: "GitHub", url: null },
     { id: "telegram", label: "Telegram", url: null },
     { id: "linkedin", label: "LinkedIn", url: null }

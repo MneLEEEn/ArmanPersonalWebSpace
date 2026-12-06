@@ -129,10 +129,34 @@ window.SITE_CONTENT.kk = {
           link: ""
         },
         {
-          name: "TODO: жобаның атауы",
-          text: "TODO: жоба не істейді және менің рөлім қандай болды",
+          name: "Family Budget Tracker",
+          text: "Командалық жоба: ортақ отбасылық бюджет. Отбасы мүшелері кірістер мен шығыстарды жазып, ортақ балансты бірден көреді, ал әкімші санаттар бойынша лимиттер белгілеп, әрекеттер журналын қарайды. Интерфейс үш тілде.",
+          tech: "Python · Streamlit · PostgreSQL / SQLite",
+          link: "https://github.com/NoName376/basics-IS-project"
+        },
+        {
+          name: "Fairly — прокторингке арналған қолданба",
+          text: "TODO: не істейді және менің рөлім қандай болды",
           tech: "TODO: технологиялар",
           link: ""
+        },
+        {
+          name: "Uni Portal",
+          text: "Студент, оқытушы және әкімші рөлдері бар оқу порталы: курстар, JWT-токендер арқылы кіру, REST API.",
+          tech: "Django REST Framework · Angular",
+          link: "https://github.com/1he0den/uni-portal"
+        },
+        {
+          name: "Smart Campus",
+          text: "Кампустағы бос аудиторияларды тексеру: сыйымдылық пен жабдық бойынша сүзгілер, брондау ережелері және автоматты тесттер.",
+          tech: "React · TypeScript · Vite · Tailwind CSS · Vitest",
+          link: "https://github.com/MneLEEEn/smart-campus-checker"
+        },
+        {
+          name: "Midnight Rampage",
+          text: "Unity қозғалтқышындағы командалық ойын.",
+          tech: "Unity · C#",
+          link: "https://github.com/nurbolik/Project-Midnight-Rampage-"
         }
       ]
     },

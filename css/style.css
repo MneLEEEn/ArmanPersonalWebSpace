@@ -325,6 +325,8 @@ p { margin: 0 0 1em; }
   border-radius: 3px;
 }
 
+.tech.todo { color: var(--ink); }
+
 .place { font-size: 1.15rem; font-weight: 700; margin-bottom: .2em; }
 .muted { color: var(--ink-soft); }
 

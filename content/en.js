@@ -129,10 +129,34 @@ window.SITE_CONTENT.en = {
           link: ""
         },
         {
-          name: "TODO: project name",
-          text: "TODO: what the project does and what your role was",
+          name: "Family Budget Tracker",
+          text: "Team project: a shared family budget. Family members record income and expenses and see the common balance right away; the admin sets monthly limits per category and reads the audit log. The interface is in three languages.",
+          tech: "Python · Streamlit · PostgreSQL / SQLite",
+          link: "https://github.com/NoName376/basics-IS-project"
+        },
+        {
+          name: "Fairly — a proctoring app",
+          text: "TODO: what it does and what your role was",
           tech: "TODO: technologies",
           link: ""
+        },
+        {
+          name: "Uni Portal",
+          text: "A university portal with student, teacher and admin roles: courses, JWT sign-in and a REST API.",
+          tech: "Django REST Framework · Angular",
+          link: "https://github.com/1he0den/uni-portal"
+        },
+        {
+          name: "Smart Campus",
+          text: "Checks which campus rooms are free: capacity and equipment filters, booking rules and automated tests.",
+          tech: "React · TypeScript · Vite · Tailwind CSS · Vitest",
+          link: "https://github.com/MneLEEEn/smart-campus-checker"
+        },
+        {
+          name: "Midnight Rampage",
+          text: "A team game made with Unity.",
+          tech: "Unity · C#",
+          link: "https://github.com/nurbolik/Project-Midnight-Rampage-"
         }
       ]
     },
